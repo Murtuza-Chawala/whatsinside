@@ -32,12 +32,12 @@ or, for any agent that speaks MCP: `npx -y github:matrixlolz/whatsinside mcp`
 ## What it opens
 
 <!-- kinds: made by "npm run readme" -->
-| | 31 kinds so far |
+| | 32 kinds so far |
 |---|---|
 | Mail | [`.msg`](https://matrixlolz.github.io/whatsinside/open/outlook-msg/) Outlook message<br>[`winmail.dat`](https://matrixlolz.github.io/whatsinside/open/winmail-dat/) Outlook mail packet |
 | Windows | [`$I…`](https://matrixlolz.github.io/whatsinside/open/recycle-bin/) Windows Recycle Bin note<br>[`thumbs.db`](https://matrixlolz.github.io/whatsinside/open/thumbs-db/) Windows folder of small pictures<br>[`.lnk`](https://matrixlolz.github.io/whatsinside/open/windows-shortcut/) Windows shortcut |
 | Mac | [`.plist`](https://matrixlolz.github.io/whatsinside/open/apple-plist/) Apple property list (binary)<br>[`.DS_Store`](https://matrixlolz.github.io/whatsinside/open/ds-store/) Mac folder note (.DS_Store) |
-| Games | [`.wad`](https://matrixlolz.github.io/whatsinside/open/doom-wad/) Doom WAD<br>[`.grp`](https://matrixlolz.github.io/whatsinside/open/duke-grp/) Duke Nukem 3D GRP archive<br>[`level.dat`](https://matrixlolz.github.io/whatsinside/open/minecraft-nbt/) Minecraft data file (NBT)<br>[`.nes`](https://matrixlolz.github.io/whatsinside/open/nes-game/) NES game (iNES) |
+| Games | [`.wad`](https://matrixlolz.github.io/whatsinside/open/doom-wad/) Doom WAD<br>[`.grp`](https://matrixlolz.github.io/whatsinside/open/duke-grp/) Duke Nukem 3D GRP archive<br>[`level.dat`](https://matrixlolz.github.io/whatsinside/open/minecraft-nbt/) Minecraft data file (NBT)<br>[`.nes`](https://matrixlolz.github.io/whatsinside/open/nes-game/) NES game (iNES)<br>[`.pak`](https://matrixlolz.github.io/whatsinside/open/quake-pak/) Quake PAK archive |
 | Music | [`.mod`](https://matrixlolz.github.io/whatsinside/open/amiga-module/) Amiga music module (MOD)<br>[`.mid`](https://matrixlolz.github.io/whatsinside/open/midi-song/) MIDI song |
 | Pictures | [`.ase`](https://matrixlolz.github.io/whatsinside/open/adobe-swatches/) Adobe swatch file (ASE)<br>[`.gbr`](https://matrixlolz.github.io/whatsinside/open/gimp-brush/) GIMP brush<br>[`.jpg`](https://matrixlolz.github.io/whatsinside/open/jpeg/) JPEG photo<br>[`.pcx`](https://matrixlolz.github.io/whatsinside/open/pcx-picture/) PCX picture<br>[`.png`](https://matrixlolz.github.io/whatsinside/open/png/) PNG picture<br>[`.qoi`](https://matrixlolz.github.io/whatsinside/open/qoi-picture/) QOI picture<br>[`.ico`](https://matrixlolz.github.io/whatsinside/open/windows-icon/) Windows icon or mouse pointer |
 | Archives | [`.gz`](https://matrixlolz.github.io/whatsinside/open/gzip/) gzip packed file<br>[`.tar`](https://matrixlolz.github.io/whatsinside/open/tar-archive/) TAR archive<br>[`.torrent`](https://matrixlolz.github.io/whatsinside/open/torrent/) Torrent file<br>[`.zip`](https://matrixlolz.github.io/whatsinside/open/zip/) ZIP archive |
