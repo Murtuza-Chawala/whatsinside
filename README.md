@@ -88,4 +88,4 @@ import { open } from 'whatsinside'
 const { kind, report } = await open(bytes, 'winmail.dat')
 ```
 
-What’s inside? has no dependencies. It was built with [Claude Code](https://claude.com/claude-code) and is looked after by [matrixlolz](https://github.com/matrixlolz). [MIT licence](LICENSE), samples included. The B612 font on the website is under the [Open Font License](site/fonts/LICENSE.txt).
+What’s inside? has no dependencies. It is looked after by [matrixlolz](https://github.com/matrixlolz). [MIT licence](LICENSE), samples included. The B612 font on the website is under the [Open Font License](site/fonts/LICENSE.txt).

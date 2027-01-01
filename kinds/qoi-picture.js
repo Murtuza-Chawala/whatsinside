@@ -85,11 +85,11 @@ export default {
     }
 
     if (dots < total) {
-      f.bytes('Dots read so far', at, 'A byte from 192 up means: repeat the next colour that often, minus 192.')
+      f.bytes('Dots read so far', at, 'A byte from 192 up means: repeat the last colour that often, minus 191.')
       f.stop('The picture data ends before every dot is drawn.')
     }
 
-    f.bytes('Dots', at, 'A byte from 192 up means: repeat the last colour that often, minus 192.')
+    f.bytes('Dots', at, 'A byte from 192 up means: repeat the last colour that often, minus 191.')
     f.expect('End mark', [0, 0, 0, 0, 0, 0, 0, 1], 'Seven zeros and a one mark the end.')
     if (f.left) f.unknown(f.left)
 
